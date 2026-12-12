@@ -1,0 +1,15 @@
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\bin\Release\net8.0\RunMinecraft.exe
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\bin\Release\net8.0\RunMinecraft.deps.json
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\bin\Release\net8.0\RunMinecraft.runtimeconfig.json
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\bin\Release\net8.0\RunMinecraft.dll
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\bin\Release\net8.0\RunMinecraft.pdb
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\RunMinecraft.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\RunMinecraft.AssemblyInfoInputs.cache
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\RunMinecraft.AssemblyInfo.cs
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\RunMinecraft.csproj.CoreCompileInputs.cache
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\RunMinecraft.dll
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\refint\RunMinecraft.dll
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\RunMinecraft.pdb
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\RunMinecraft.genruntimeconfig.cache
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\ref\RunMinecraft.dll
+C:\Users\57620425\source\repos\RunMinecraft\RunMinecraft\obj\Release\net8.0\RunMinec.CFDC6C48.Up2Date
