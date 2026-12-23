@@ -1,0 +1,15 @@
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\bin\Release\net8.0\MinecraftJavaRunner.exe
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\bin\Release\net8.0\MinecraftJavaRunner.deps.json
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\bin\Release\net8.0\MinecraftJavaRunner.runtimeconfig.json
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\bin\Release\net8.0\MinecraftJavaRunner.dll
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\bin\Release\net8.0\MinecraftJavaRunner.pdb
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\MinecraftJavaRunner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\MinecraftJavaRunner.AssemblyInfoInputs.cache
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\MinecraftJavaRunner.AssemblyInfo.cs
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\MinecraftJavaRunner.csproj.CoreCompileInputs.cache
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\MinecraftJavaRunner.dll
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\refint\MinecraftJavaRunner.dll
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\MinecraftJavaRunner.pdb
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\MinecraftJavaRunner.genruntimeconfig.cache
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\ref\MinecraftJavaRunner.dll
+C:\Users\57620425\source\repos\MinecraftJavaRunner\MinecraftJavaRunner\obj\Release\net8.0\Minecraf.A3AE098D.Up2Date
